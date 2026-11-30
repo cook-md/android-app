@@ -3,6 +3,75 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.16.0] - 2026-11-30
+
+### Added
+
+- Add anything to the shopping list without a recipe. Tap + on the Shop list tab and type
+  "Milk 2 l", "3 lemons" or just "Bread": the amount is picked out as you type and the item
+  lands in its aisle, added to a row of the same name if there is one.
+
+  <img src="changelog/0.16.0/851-add-ingredient.png" alt="Typing Milk 2 l into the shopping list, with the amount picked out beside the field and the sugar just added highlighted in its aisle" width="300">
+
+- Paste a whole list into the same field to add it in one go. Each line becomes an item you can
+  fix or remove before adding, and Undo takes them all back.
+- Items you added by hand are listed under "Other" on the Recipe tab. Long-press one to edit or
+  delete it, or swipe it left to delete; the group's menu deletes them all.
+- Choose which optional ingredients to buy. A recipe can mark an ingredient or
+  a linked recipe as optional (`@?chives{2}`, `@?./Sauces/Aioli{}`); Add to
+  list on the recipe now asks which of them you want, next to the linked
+  recipes, and leaves the rest off the list.
+
+  <img src="changelog/0.16.0/856-optional-ingredients.png" alt="The Add to list sheet with chives, parmesan and aioli under “Optional”" width="300">
+- An amount a recipe gives as a range, such as 2–3 cloves of garlic, now works like any other
+  amount. Both ends follow when you scale the recipe, tapping the amount scales the recipe by
+  its lower end, and it reads "2–3 cloves" everywhere.
+- The shopping list adds ranges up. Two recipes that need 2–3 cloves of garlic and one that
+  needs 1 make "garlic 5–7 cloves", and so does a clove you typed in yourself.
+- A recipe that uses another recipe a range of times, such as 2–3 batches of sauce, adds the
+  lower number to the shopping list, the same as the iPhone app.
+- A timer for a range of time, such as 25–30 minutes, starts at 25 minutes. When it goes off
+  you can add the 5 minutes that are left, or restart it.
+
+### Changed
+
+- The share button on the shopping list now opens a menu with two ways to send the list.
+  "Export as text" sends what is still to buy as plain lines under each aisle name, leaving
+  out what you have ticked off. "Export as Markdown" sends the whole list as a checklist: each
+  aisle is a heading and each item a tick box (`- [ ] Milk, 2 l`), so it pastes into a notes
+  app as a list you can tick off. In both, an item with no amount is just its name, without a
+  stray comma after it.
+- Optional ingredients are no longer bought unless you pick them. Until now an
+  optional ingredient went on the shopping list like any other; now it is on
+  the list only when you tick it while adding the recipe, as in CookCLI and
+  the iOS app. Recipes already on your list stop counting their optional
+  ingredients too.
+- A dish a meal plan marks as optional (`@?./Desserts/Cake{}`) is no longer
+  bought when you add the whole plan to the shopping list.
+
+### Fixed
+
+- Signing in to a large recipe library no longer ends in "Unexpected sync error" over an empty
+  list. Recipes now appear as they download, and if the app is closed partway, the next sync
+  picks up where it stopped.
+- A shopping list that holds only items with no recipe, such as ones typed in on another
+  device, no longer shows as empty.
+- An amount another app or tool wrote on the shopping list as a fraction ("1/2 cup") now adds
+  up with the same ingredient from your recipes, instead of showing beside it as text.
+- An optional ingredient chosen in CookCLI is no longer counted twice on the
+  shopping list.
+- The shopping list no longer runs two ranges of one ingredient together as "2-32-3 cloves".
+- A step timer for part of an hour, such as 1.5 hours, now runs for an hour and a half, not
+  two hours.
+- The timer sheet for a step timer with no name is titled "Timer", not "Timer - ".
+- Tapping an amount written as a fraction, such as 1/2 tsp, to scale the recipe now works.
+  Before, Save said the number was not valid and the plus and minus buttons did nothing.
+- Setting up your first recipes on a slow connection no longer gives up after two
+  minutes and hands you the sample recipes instead of the ones picked for you.
+- A file in a Google Drive recipes folder that Drive cannot open as a plain file,
+  such as a Google Doc named like a recipe, is now left out. Pulling to refresh
+  My recipes showed an error every time while one was there.
+
 ## [0.15.0] - 2026-11-17
 
 ### Added
@@ -21,6 +90,19 @@ notes stay in the private repository; this file is generated from it.
 - "Skip" on any of the questions after "Get started" now closes them and opens an empty recipe
   list, so you can start with only your own recipes. "Get sample recipes" there asks the
   questions again, and "Skip" brings you back to the list without adding anything.
+- The free-trial card at the end of setup now says what the trial gives you: "Try all app
+  features free for 7 days".
+  
+- "Start free trial" on that card now opens the Google Play purchase for the plan the card
+  describes, in one tap. If you close the Play sheet you see all plans, as before. Once a plan
+  is bought, setup ends and your recipes open.
+- The free-trial card now spells out the terms ("No charge today, then … Auto-renews … until
+  canceled"), links to the Terms of Use and Privacy Policy, and offers "Already have an
+  account? Sign in" when you are signed out. If the account you sign in to already has a
+  plan, the card goes away.
+  
+- The plans screen now says that sync covers your shopping list as well as your recipes.
+  
 
 ### Fixed
 
