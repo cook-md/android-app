@@ -83,6 +83,8 @@ notes stay in the private repository; this file is generated from it.
   page first to clip only that. "Browse the web" in the + menu on My recipes opens the
   tab.
 
+  <img src="changelog/0.15.0/847-browser-tab.png" alt="The Browser tab on Clip Recipe showing a recipe page for lemon garlic spaghetti, with the Clip Recipe button below it" width="300">
+
 ### Changed
 
 - Cook mode no longer opens a section with an empty ingredients page when the section uses
