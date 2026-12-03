@@ -3,6 +3,102 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.17.0] - 2026-12-03
+
+### Added
+
+- Your recipes show up in other apps. The app's own recipes folder appears as
+  "Cook" in the system file picker and in file managers that list app folders.
+  Open a recipe in a text editor, drop in a `.cook` file, rename or move things
+  around: the app picks the change up, and so does sync. While you use a folder
+  of your own, "Cook" holds a short README saying where your recipes are and
+  how to switch back.
+  
+
+  <img src="changelog/0.17.0/815.png" alt="The system file picker listing the Cook folder with a Dinner folder and Pancakes.cook" width="300">
+- Go back to the app's own folder from Settings. With a folder of your own
+  selected, "Change" under Recipe Storage now offers "Internal app folder" as
+  well as "Choose a folder…". Your folder and its recipes stay as they are.
+
+### Changed
+
+- A `.cook` or `.menu` file opened from another app, a mail attachment or
+  Downloads is now shown as a preview only, with no Save button. To keep it,
+  move the file into your recipes folder with a file manager. "Import a file"
+  is gone from the + menu for the same reason. Recipes shared by link still
+  have Save.
+  
+- The Cook Pro plan card describes the CookBot allowance as "about 28
+  prompts a month" where it said "28 conversations".
+  
+- Tapping a recipe on a meal plan opens it at the amount the plan asks for:
+  `@./Pancakes{4%servings}` opens at four servings, `@./Pancakes{2}` at twice
+  the recipe. The plan's amount is not kept: opened from the recipe list, the
+  recipe is at its own scale again.
+- A meal plan shows each recipe by its name alone, without the folders it is
+  in, and next to it the amount the plan asks for: "4 servings" for servings,
+  "x2" for a number, and any other amount as written ("1 slice").
+- What a meal plan says before its first day sits at the top on its own,
+  instead of under a "Day 1" bar.
+  
+
+### Fixed
+
+- Adding a recipe to the shopping list works when a recipe it links to has a
+  mistake in it. Before, nothing was added. Now the recipe's own ingredients
+  go on the list, with a note naming the linked recipe that couldn't be read.
+  
+- Adding photos to clip a recipe no longer closes the app on a phone with
+  no app to pick photos with. It now says so, and how to turn the Files app
+  back on.
+  
+- In cooking mode, a step with no ingredients starts on the left like every
+  other step, instead of sitting in the middle of the screen.
+  
+- The mise en place page lists each ingredient once, with the amounts added
+  up, as the recipe page does. Before, an ingredient mentioned in two steps
+  was listed twice.
+  
+- In Report problem, the Enter key starts a new line in your message
+  instead of sending the form, so you can write a message in paragraphs.
+  Send it with the Done button.
+  
+- "Last synced … ago" in Settings keeps counting while you look at it,
+  instead of staying at "0 secs ago" until something else changes.
+  
+- A recipe that links another one by servings, like a burrito with
+  `@./Beans{4%servings}`, now adds the right amount of beans to the shopping
+  list: four servings of a recipe that serves two is twice that recipe, not
+  four times. This holds whether you add the whole burrito or only the beans.
+  A link written with another unit, like `@./Salsa{1%jar}`, no longer
+  multiplies the salsa.
+  
+- After you buy a plan, the paywall keeps showing that it's confirming your
+  purchase instead of flicking back to the list of plans. If you picked the
+  yearly plan and came back from Google Play without buying, yearly stays
+  selected.
+  
+- Settings shows the name of the recipe folder you chose, like "Recipes",
+  instead of a code like "/tree/primar...ts/Recipes".
+  
+- Step photos land on the same steps as in Cook Editor and CookCLI. A photo
+  named `Recipe.Section.Step.jpg` shows on that step of that section; before,
+  every section after the first repeated the first section's photos. Every
+  section counts when numbering, an opening note or a section of notes only
+  included. Photos numbered across the whole recipe (`Roast Chicken.3.jpg`)
+  now continue into the later sections instead of starting over in each one.
+  
+- A recipe timer of 20 seconds, or any time with seconds that aren't a
+  multiple of 15, opens with that time instead of 0:00, so it can be started
+  from the recipe.
+  
+- Every timer alarm rings with sound. Before, when an alarm rang out without
+  being dismissed, the next one only vibrated.
+  
+- Tapping pause just as a timer reaches zero no longer crashes the app when
+  you then tap play. The timer rings as it should.
+  
+
 ## [0.16.0] - 2026-11-30
 
 ### Added
