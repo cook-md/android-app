@@ -3,6 +3,112 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.19.0] - 2026-12-18
+
+### Added
+
+- Choose the language Cook speaks, apart from your phone's: Settings has a new
+  App language row that opens Android's language list for the app (English,
+  Deutsch, Español, Français or Português) and shows the one in use. On
+  Android 13 and later; the same choice is in your phone's Settings under
+  Apps › Cook › Language.
+
+  <img src="changelog/0.19.0/app-language.png" alt="Settings with the new Language section: App language, System default" width="300">
+- Export a recipe from the menu on its page as a PDF to print or send, with
+  its photos, or as text to paste into a message or a note. Both use the
+  servings you picked.
+
+  <img src="changelog/0.19.0/export-pdf-text-recipe.png" alt="The first page of a recipe exported as a PDF, with its photo, facts, ingredients and cookware" width="300">
+- Share the shopping list as a PDF: the aisles in two columns, each item with
+  a tick box, the ones you already have printed ticked.
+
+  <img src="changelog/0.19.0/export-pdf-text-shopping-list.png" alt="A shopping list PDF with its aisles in two columns and three items ticked off" width="300">
+- Export a meal plan as a PDF from the menu on its page, to print or send:
+  every day with its meals, the recipes and their portions at the plan's
+  scale, and its notes.
+
+  <img src="changelog/0.19.0/export-pdf-text-meal-plan.png" alt="A week's meal plan exported as a PDF, each day with its meals and recipes" width="300">
+- Write a meal plan in the app: tap + and choose New meal plan. It starts as a
+  week from today with breakfast, lunch and dinner, ready for you to add your
+  recipes, and is saved to your Plans folder.
+
+  <img src="changelog/0.19.0/meal-plan-editor.png" alt="A new meal plan, starting as a week from today with its meals" width="300">
+- Change a meal plan you already have: choose Edit meal plan from the ⋯ menu on
+  its page, or Edit from its ⋮ menu in a folder.
+- Notes in a recipe show their bold, italics and links. Write
+  `> **Make ahead:** keeps *3 days*, see the [video](https://example.com)`,
+  or link to another of your recipes with `[Spinach pie](<./Spinach pie.cook>)`
+  and tap it to open that recipe, also while cooking. A web address in a note
+  can now be tapped on the Steps tab too.
+
+  <img src="changelog/0.19.0/note-formatting.png" alt="A flatbread recipe whose note has bold and italic words, a web link and a link to Spinach pie" width="300">
+- See where a link in a recipe's note leads before you open it: press and
+  hold the note to get its web and email links with their addresses.
+
+  <img src="changelog/0.19.0/note-link-menu.png" alt="A flatbread recipe with a menu under its note, showing the addresses of the shaping guide and of Write to us" width="300">
+- Add your own photos to a recipe. Choose Add photo in the recipe's ⋮ menu for
+  its title photo, or in cooking mode's ⋮ menu for the step you are on. Take a
+  photo or pick one from your gallery; you can replace or delete it later.
+
+  <img src="changelog/0.19.0/recipe-photos.png" alt="The Add photo sheet over a recipe, with Take photo and Choose from gallery" width="300">
+
+### Changed
+
+- In the + menu on My recipes, a line now separates what you write yourself, a
+  recipe or a meal plan, from the ways to import a recipe.
+- Cook now needs Android 9 or later. On Android 8, the version you have keeps
+  working, but there are no more updates.
+- Search ignores accents: "crepes" finds "Crêpes", and the other way round.
+- A recipe with no ingredients or no steps no longer shows an empty Ingredients
+  or Steps tab, as cookware and details already did.
+
+### Fixed
+
+- Tags written as a list, one to a line, as **Create manually** writes them,
+  now show on the recipe, on its row in My recipes and in Favourites by tag.
+- A link to another recipe opens it however its file is spelled: a link to a
+  meal plan, to a file ending in `.COOK`, through another folder, or to a name
+  with an accent that was saved on an iPhone or iPad. The same goes for
+  recipes in a meal plan and for `cook://my/` links.
+- Tapping a link to a recipe that is not there says "Recipe unavailable"
+  instead of opening an error page.
+- Closing a menu or a sheet with a back swipe no longer sometimes closes the
+  whole app.
+- With TalkBack on, the bin at the top of the shopping list is now read out as
+  "Clear shopping list" instead of as a button with no name.
+- A recipe with many lines of details at the top, such as a full nutrition
+  table, now shows its title, photo and tags in lists.
+- A recipe with an accent in its name, such as "Crème brûlée", keeps its photos
+  when the recipe and the photos came from different devices.
+- The German, Spanish, French and Portuguese versions read as one app: each
+  addresses you the same way on every screen, uses one word for each thing
+  (signing in, importing a recipe, your plan), and matches the iPhone app's
+  wording. Spanish is now Spain's throughout, and Portuguese is Brazil's.
+- In Spanish, French and Portuguese, the Terms of Use and Privacy Policy
+  links on the sign-up screen can be tapped again, and so can the "here"
+  link on the About screen in German.
+- The Scale sheet's button reads as an action in every language, durations
+  are abbreviated the same way for one minute as for two, and a few wrong
+  translations are fixed, such as Portuguese "dairy-free" saying
+  "lactose-free".
+- A note written as `> text` in a meal plan now shows as a note, without the
+  `>` in front of it, as it does on iPhone.
+- Meal plan days show their date as your plan writes it, year first (2026-12-07), on the
+  screen and in the PDF, as on iPhone, so 7 December no longer reads as July 12.
+- A recipe with a mistake in its text, such as a pan with no name, can be
+  opened again. Its page says what is wrong and on which line, shows the text,
+  and has a button to fix it; once you save the fix, the recipe is back. The
+  editor's preview shows the mistakes while you write, and a recipe you import
+  or are sent can be looked at and saved even if it has one.
+
+  <img src="changelog/0.19.0/recipe-mistakes.png" alt="A tomato soup recipe that can't be shown, with the two lines to fix and an Edit recipe button" width="300">
+- On a recipe's page you can swipe to the next tab from anywhere below a short
+  list, not only on the list itself.
+- A recipe you just saved and then renamed, moved or deleted in another app
+  no longer stays in Cook as a second copy that can't be moved. It used to
+  linger for up to ten minutes when your recipes are in a folder on the phone
+  or in a cloud drive.
+
 ## [0.18.0] - 2026-12-13
 
 ### Added
