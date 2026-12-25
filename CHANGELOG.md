@@ -3,6 +3,26 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.21.0] - 2026-12-25
+
+### Added
+
+- Sort your shopping list into the aisles of your store with CookBot, which
+  comes with Cook Pro. Look through its suggestion, move what belongs
+  elsewhere, and accept. When it finds another name for something you have,
+  such as spring onion and green onion, your list shows the two as one, unless
+  you keep them separate.
+
+  <img src="changelog/0.21.0/aisle-sort.png" alt="Suggested aisles, with the line Same as green onion under Spring onion" width="300">
+- Put an item in an aisle yourself: hold it under "Other" on your shopping
+  list and pick one. This needs no plan and no connection.
+- When you have no aisles yet, the shopping list says how to write them down.
+- Add your shopping list to Google Tasks from the share menu, so it's on your
+  phone's Google Tasks widget. What's left to buy goes into a "Cook Shopping
+  List" list in aisle order, with amounts as notes. Add it again after a
+  change: new items take their place, and amounts are updated. Nothing you
+  tick in Google Tasks comes back to Cook.
+
 ## [0.20.0] - 2026-12-23
 
 ### Added
