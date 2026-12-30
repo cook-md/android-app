@@ -3,6 +3,58 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.22.0] - 2026-12-29
+
+### Added
+
+- Colours while you write: the recipe and meal plan editor shows ingredients,
+  cookware, timers, amounts, sections and meals each in their own colour, so a
+  missing bracket is easy to see.
+
+  <img src="changelog/0.22.0/editor-colours.png" alt="A recipe in the editor with its ingredients, cookware and timers in colour" width="300">
+- Suggestions while you write: type `@` or `#` in the editor and tap a name
+  above the keyboard. Recipes offer the ingredients and cookware you already
+  used and the products of your aisles; meal plans offer your recipes first, so
+  nobody has to type where a recipe is. The new row also has undo, redo and the
+  Cooklang symbols, which are hard to find on a phone's keyboard.
+
+  <img src="changelog/0.22.0/editor-suggestions.png" alt="Two recipes suggested above the keyboard while writing a meal plan" width="300">
+- Line numbers in the recipe and meal plan editor.
+- Take a copy of all your recipes: Export all recipes, in Settings under Recipe
+  Storage, puts them in one .zip with their photos, meal plans and folders. Save
+  it to your phone or to Drive. It's there when your recipes are kept in the app
+  itself.
+
+  <img src="changelog/0.22.0/export-all-recipes.png" alt="Export all recipes in Settings, under the current folder" width="300">
+- The Nutrition tab works out the nutrition of recipes that don't have it, from
+  their ingredients. Comes with Cook Basic and Cook Pro.
+- Recipes with nutrition values in their metadata show them in a Nutrition tab.
+  Settings has a switch to hide it.
+- Turn off what you don't use: Settings has a new Features card with a switch
+  for the shopping list, meal plans and favourites. Turning a feature off hides
+  it. Nothing is deleted: meal plans you already have stay among your recipes,
+  and everything comes back when you turn the feature on again.
+
+### Changed
+
+- Accounts with free sync from before Cook Cloud's plans can now buy a plan
+  for what theirs lacks. Their free sync and imports stay if they cancel.
+- Short messages such as "Meal plan has been updated" and "Couldn't save the recipe" now all look
+  the same. They no longer cover the buttons at the bottom of a recipe, a meal plan or cooking
+  mode, and are no longer hidden behind the keyboard.
+- Meal plans no longer have a scale button. A plan shows the portions written
+  in it, and you can still scale each recipe on its own page. A plan you had
+  scaled is back to its written portions.
+
+### Fixed
+
+- Tapping the back arrow in Settings twice in a row no longer leaves an empty
+  screen.
+- After you tap a timer's notification, the Recipe tab opens your recipes again.
+  It used to stay on Kitchen.
+- The first time you use the app, Back goes from any tab to My recipes. It used
+  to walk through every tab you had visited.
+
 ## [0.21.0] - 2026-12-25
 
 ### Added
